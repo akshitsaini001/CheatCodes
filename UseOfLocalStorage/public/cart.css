@@ -1,0 +1,45 @@
+.quantity-controller{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 5px;
+    align-items: center;
+    width: 150px;
+    padding: 20px 10px;
+    
+}
+
+.btn{
+    border: 1px solid black;
+    width: 30px;
+    height: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+
+}
+
+.cart-item{
+    border: 1px solid black;
+    margin: 10px 5px;
+    border-radius: 10px;
+    padding: 10px 20px;
+}
+
+.bill{
+    display: flex;
+    justify-content: space-evenly;
+    margin-top: 20px;
+    border: 1px solid black;
+    border-radius: 10px;
+}
+
+#placeOrder{
+    margin-top: 10px;
+    width: 100%;
+    padding: 10px 0;
+    border-radius: 10px;
+}
+
+.dsp_none{
+    display: none;
+}

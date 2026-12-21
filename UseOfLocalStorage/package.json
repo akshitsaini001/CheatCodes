@@ -1,0 +1,10 @@
+{
+  "dependencies": {
+    "ejs": "^7.0.2",
+    "ejs-mate": "^4.0.0",
+    "express": "^5.3.0",
+    "gitignore": "^0.7.0",
+    "method-override": "^3.0.0",
+    "mongoose": "^9.13.4"
+  }
+}

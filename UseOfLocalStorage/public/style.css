@@ -1,0 +1,23 @@
+h1{
+    background-color: red;
+}
+
+.quantity-controller{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 5px;
+    border: 1px solid black;
+    
+}
+
+.btn{
+    border: 1px solid black;
+    width: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+.dsp_none{
+    display: none;
+}

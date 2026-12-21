@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <h1>Hello World</h1>
+  <a href="/cart">Cart</a>
+  <div>
+    <% for(item of items){ %>
+    <div style="display: inline-block; border: 1px solid black; padding: 20px; border-radius: 20px;">
+      <h2><%= item.name %></h2>
+      <p><%= item.description %></p>
+      <h3>Price - <%= item.price %></h3>
+
+      <button itemId="<%= item.id %>" class="addBtn" type="button">Add To Cart</button>
+      <div class="quantity-controller dsp_none">
+        <button class="btn decrease-btn" type="button" aria-label="Decrease quantity">-</button>
+        <div class="quantity">0</div>
+        <button class="btn increase-btn" type="button" aria-label="Increase quantity">+</button>
+      </div>
+    </div>
+
+    <% } %>
+  </div>
+
+  <form style="border: 1px solid black; margin-top: 20px; padding: 10px; border-radius: 10px; border-radius: 20px;" method="post" action="/new">
+    <input type="text" name="name" placeholder="enter the name" required>
+    <br>
+    <input type="text" name="description" placeholder="description" required>
+    <br>
+    <input type="number" name="price" placeholder="enter price" required>
+    <hr>
+    <button>Add</button>
+  </form>
+
+  <script src="/script.js"></script>
+
+</body>
+
+</html>
